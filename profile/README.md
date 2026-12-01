@@ -17,6 +17,7 @@ Every repository here is one project you can open, change and build:
 | Project | What it is |
 | --- | --- |
 | [cnc-dual-carriage-table](https://github.com/robot-studio-projects/cnc-dual-carriage-table) | A desktop CNC table: fixed belt gantry with two independent carriages, a moving Y table on MGN12 rails with a T8 lead screw, a Z axis with an RS-775 spindle, a slotted bed with hold-down clamps. 307 parts, 4 axes. |
+| [prusa-i3-mk3s](https://github.com/robot-studio-projects/prusa-i3-mk3s) | The Original Prusa i3 MK3S+ 3D printer rebuilt from Prusa's open-source files: printed parts from their STEP and STL, frame from their DXF, travel from Prusa Firmware. 95 parts, X/Y/Z over their full travel. GNU GPL, like Prusa's files. |
 
 ## Using a project
 
